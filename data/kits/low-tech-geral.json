@@ -1,0 +1,33 @@
+{
+  "slug": "low-tech-geral",
+  "name": "Materiais Low-Tech & Reaproveitamento",
+  "platform": "Low-Tech",
+  "description": "Materiais acessíveis e recicláveis para estruturar protótipos físicos mesmo sem maquinário avançado.",
+  "components": [
+    {
+      "name": "Papelão, cartolina e palitos de picolé",
+      "category": "estrutura",
+      "specs": "Chassi, suportes e maquetes"
+    },
+    {
+      "name": "Garrafas PET e tampinhas recicladas",
+      "category": "estrutura",
+      "specs": "Reservatórios, rodas e conexões"
+    },
+    {
+      "name": "Cola quente / fita isolante / abraçadeiras",
+      "category": "fixacao",
+      "specs": "Fixação rápida de sensores e fios"
+    },
+    {
+      "name": "Suporte de pilhas AA ou Power Bank USB",
+      "category": "energia",
+      "specs": "Alimentação portátil do protótipo"
+    },
+    {
+      "name": "Mini bomba d'água 5V + mangueira fina",
+      "category": "atuador",
+      "specs": "Irrigação automatizada em pequena escala"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "arduino-estadual",
+  "name": "Kit Didático Estadual — Arduino",
+  "platform": "Arduino",
+  "description": "Kit padrão de robótica e prototipagem fornecido pela rede estadual com placa Arduino Uno e sensores básicos.",
+  "components": [
+    {
+      "name": "Placa Arduino Uno R3 + Cabo USB",
+      "category": "controlador",
+      "specs": "Microcontrolador ATmega328P, 5V, 14 pinos digitais, 6 analógicos"
+    },
+    {
+      "name": "Protoboard 400 ou 830 pontos",
+      "category": "prototipagem",
+      "specs": "Matriz de contatos sem solda"
+    },
+    {
+      "name": "Conjunto de Jumpers (M-M, M-F, F-F)",
+      "category": "prototipagem",
+      "specs": "Cabos de conexão para protoboard"
+    },
+    {
+      "name": "LEDs Difusos (Vermelho, Verde, Amarelo) + Resistores 220Ω",
+      "category": "atuador",
+      "specs": "Sinalização visual básica"
+    },
+    {
+      "name": "Botões Táteis (Push Button) + Resistores 10kΩ",
+      "category": "entrada",
+      "specs": "Entrada digital de acionamento"
+    },
+    {
+      "name": "Potenciômetro 10kΩ",
+      "category": "sensor",
+      "specs": "Entrada analógica variável"
+    },
+    {
+      "name": "Sensor Ultrassônico HC-SR04",
+      "category": "sensor",
+      "specs": "Medição de distância (2cm a 400cm)"
+    },
+    {
+      "name": "Sensor de Temperatura e Umidade DHT11",
+      "category": "sensor",
+      "specs": "Temperatura (0–50°C) e umidade relativa do ar"
+    },
+    {
+      "name": "Sensor de Luminosidade LDR",
+      "category": "sensor",
+      "specs": "Fotoresistor para detecção de luz ambiente"
+    },
+    {
+      "name": "Sensor de Umidade do Solo",
+      "category": "sensor",
+      "specs": "Sonda analógica/digital para solo (hortas e plantas)"
+    },
+    {
+      "name": "Buzzer Piezoelétrico",
+      "category": "atuador",
+      "specs": "Emissor sonoro para alertas e sinais"
+    },
+    {
+      "name": "Micro Servo Motor SG90",
+      "category": "atuador",
+      "specs": "Movimento angular de 0° a 180° (5V)"
+    },
+    {
+      "name": "Módulo Relé 1 Canal 5V",
+      "category": "atuador",
+      "specs": "Acionamento de cargas externas de baixa tensão"
+    },
+    {
+      "name": "Display LCD 16x2 (com módulo I2C)",
+      "category": "display",
+      "specs": "Exibição de textos e leituras de sensores"
+    }
+  ]
+}

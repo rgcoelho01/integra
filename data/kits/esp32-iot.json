@@ -1,0 +1,63 @@
+{
+  "slug": "esp32-iot",
+  "name": "Kit Maker — ESP32 & IoT",
+  "platform": "ESP32",
+  "description": "Módulo para escolas equipadas com microcontrolador ESP32 com conectividade Wi-Fi e Bluetooth integrada.",
+  "components": [
+    {
+      "name": "Placa ESP32 DevKit V1 (Wi-Fi + BLE)",
+      "category": "controlador",
+      "specs": "3.3V, Wi-Fi 2.4GHz, Bluetooth, múltiplos ADC/PWM"
+    },
+    {
+      "name": "Cabo USB de Dados (Micro-USB ou USB-C)",
+      "category": "prototipagem",
+      "specs": "Alimentação e gravação de firmware no ESP32"
+    },
+    {
+      "name": "Protoboard 830 pontos + Jumpers",
+      "category": "prototipagem",
+      "specs": "Montagem de circuitos 3.3V"
+    },
+    {
+      "name": "Display OLED 0.96\" I2C (SSD1306)",
+      "category": "display",
+      "specs": "128x64 px, alimentação 3.3V, barramento I2C"
+    },
+    {
+      "name": "Sensor de Temperatura e Umidade DHT22 / DHT11",
+      "category": "sensor",
+      "specs": "Monitoramento ambiental compatível com 3.3V"
+    },
+    {
+      "name": "Sensor de Movimento PIR (HC-SR501)",
+      "category": "sensor",
+      "specs": "Detecção de presença infravermelho"
+    },
+    {
+      "name": "Sensor de Luminosidade LDR",
+      "category": "sensor",
+      "specs": "Leitura analógica de iluminação"
+    },
+    {
+      "name": "Sensor de Umidade do Solo Capacitivo",
+      "category": "sensor",
+      "specs": "Operação 3.3V resistente à corrosão"
+    },
+    {
+      "name": "LED RGB + Resistores",
+      "category": "atuador",
+      "specs": "Indicação visual multicolorida"
+    },
+    {
+      "name": "Buzzer Ativo 3.3V/5V",
+      "category": "atuador",
+      "specs": "Sinalização sonora"
+    },
+    {
+      "name": "Módulo Relé 1 Canal",
+      "category": "atuador",
+      "specs": "Automação de bombas pequenas ou iluminação 5V/12V"
+    }
+  ]
+}
